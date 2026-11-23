@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[Paper](https://arxiv.org/abs/2605.27759) | [Website](https://jstmn.github.io/colosseum-v2-website/) | [Lerobot Integration](https://github.com/jstmn/lerobot_colosseum_v2)
+[Paper](https://arxiv.org/abs/2605.27759) | [Website](https://colosseum-v2.github.io/) | [Lerobot Integration](https://github.com/jstmn/lerobot_colosseum_v2)
 
 </div>
 
